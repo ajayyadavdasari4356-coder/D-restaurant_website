@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Delicious Bites - Online Restaurant</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="home-page">
+
+<header>
+<h1>Delicious Bites</h1>
+<p>Fresh, Tasty Food Delivered to Your Door</p>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="menu.html">Menu</a>
+<a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+<a href="orders.html">My Orders</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="hero">
+<h2>Welcome to Delicious Bites</h2>
+<p>Order your favorite dishes online and enjoy home delivery.</p>
+<a href="menu.html" class="btn">View Menu</a>
+</section>
+
+<section id="featured">
+<h2>Featured Dishes</h2>
+<div class="dish">
+<img src="images/margherita-pizza.jpg" alt="Margherita Pizza">
+<h3>Margherita Pizza</h3>
+<p>₹129.99</p>
+<button onclick="addToCart('Margherita Pizza', 129.99)">Add to Cart</button>
+</div>
+<div class="dish">
+<img src="images/classic-burger.jpg" alt="Classic Burger">
+<h3>Classic Burger</h3>
+<p>₹99.99</p>
+<button onclick="addToCart('Classic Burger', 99.99)">Add to Cart</button>
+</div>
+<div class="dish">
+<img src="images/Pasta Carbonara.jpg">
+<h3>Pasta Carbonara</h3>
+<p>₹149.99</p>
+<button onclick="addToCart('Pasta Carbonara', 149.99)">Add to Cart</button>
+</div>
+<div class="dish">
+    <img src="images/Grilled Chicken.jpg" alt="Grilled Chicken">
+    <h4>Grilled Chicken</h4>
+    <p>₹299.99</p>
+    <button onclick="addToCart('Grilled Chicken', 299.99)">Add to Cart</button>
+</div>
+</section>
+
+<section id="about">
+<h2>About Us</h2>
+<p>We serve the best quality food with fresh ingredients. Order now!</p>
+</section>
+
+<footer id="contact">
+<p>© 2026 Delicious Bites</p>
+<p>Contact: info@deliciousbites.com | Phone: (6281913543) 456-7890</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
