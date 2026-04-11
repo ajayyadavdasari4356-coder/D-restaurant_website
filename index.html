@@ -26,6 +26,181 @@
 <a href="menu.html" class="btn">View Menu</a>
 </section>
 
+<section id="slider">
+<h2>Delicious Moments</h2>
+<div class="slider-wrapper">
+    <div class="slider-track">
+        <div class="slide" data-image="https://images.unsplash.com/photo-1543779210-9c05d2f2c225?auto=format&fit=crop&w=3840&q=80" data-title="Margherita Pizza">
+            <img src="https://images.unsplash.com/photo-1543779210-9c05d2f2c225?auto=format&fit=crop&w=3840&q=80" alt="Margherita Pizza">
+            <div class="slide-caption"><h3>Margherita Pizza</h3><p>Hot, cheesy and ready to enjoy.</p></div>
+        </div>
+        <div class="slide" data-image="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=3840&q=80" data-title="Classic Burger">
+            <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=3840&q=80" alt="Classic Burger">
+            <div class="slide-caption"><h3>Classic Burger</h3><p>Juicy burgers made fresh.</p></div>
+        </div>
+        <div class="slide" data-image="https://images.unsplash.com/photo-1525755662778-989d0524087e?auto=format&fit=crop&w=3840&q=80" data-title="Pasta Carbonara">
+            <img src="https://images.unsplash.com/photo-1525755662778-989d0524087e?auto=format&fit=crop&w=3840&q=80" alt="Pasta Carbonara">
+            <div class="slide-caption"><h3>Pasta Carbonara</h3><p>Creamy pasta for comfort cravings.</p></div>
+        </div>
+        <div class="slide" data-image="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=3840&q=80" data-title="Grilled Chicken">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=3840&q=80" alt="Grilled Chicken">
+            <div class="slide-caption"><h3>Grilled Chicken</h3><p>Perfectly spiced and grilled.</p></div>
+        </div>
+    </div>
+</div>
+<p class="slider-hint">Click any image to open it instantly.</p>
+</section>
+
+<section id="testimonials">
+    <h2>What Our Customers Say</h2>
+    <div class ="testimonial">
+        <p>"At our restaurant, every dish is crafted with passion, blending fresh ingredients and rich flavors to create an unforgettable dining experience. We believe that food is more than just a meal—it’s a moment of joy, a reason to gather, and a way to create lasting memories. From the first bite to the last, we invite you to relax, indulge, and savor the taste of something truly special. Come hungry, leave happy, and let every flavor tell you a story."</p>
+    </div>
+</section>"
+<style>
+#testimonials {
+    text-align: center;
+    padding: 50px 20px;
+    background: #fff8f0;
+}
+
+#testimonials h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.testimonial p {
+    font-size: 20px; /* font size pencham */
+    line-height: 1.8;
+    color: #555;
+    max-width: 800px;
+    margin: auto;
+    
+    /* animation */
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeUp 1.5s ease forwards;
+}
+
+/* animation keyframes */
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+</style>
+
+<style>
+#testimonials {
+    text-align: center;
+    padding: 60px 20px;
+    background: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836') no-repeat center/cover;
+    color: #fff;
+    position: relative;
+}
+
+/* dark overlay */
+#testimonials::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0,0,0,0.6);
+}
+
+#testimonials h2,
+.testimonial {
+    position: relative;
+    z-index: 1;
+}
+
+.testimonial p {
+    font-size: 20px;
+    line-height: 1.8;
+    max-width: 800px;
+    margin: auto;
+    background: rgba(0,0,0,0.5);
+    padding: 20px;
+    border-radius: 10px;
+
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeUp 1.5s ease forwards;
+}
+
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+</style>
+<style>
+#testimonials {
+    text-align: center;
+    padding: 60px 20px;
+    background: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836') no-repeat center/cover;
+    color: #fff;
+    position: relative;
+    font-family: 'Poppins', sans-serif; /* new font */
+}
+
+/* dark overlay */
+#testimonials::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.7); /* konchem dark chesam for clarity */
+}
+
+/* content visible */
+#testimonials h2,
+.testimonial {
+    position: relative;
+    z-index: 1;
+}
+
+/* heading style */
+#testimonials h2 {
+    font-size: 36px;
+    margin-bottom: 25px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* paragraph style */
+.testimonial p {
+    font-size: 22px;
+    line-height: 1.9;
+    max-width: 750px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 12px;
+
+    background: rgba(255, 255, 255, 0.15); /* glass effect */
+    backdrop-filter: blur(8px);
+
+    color: #fff;
+    text-shadow: 1px 1px 5px rgba(0,0,0,0.8); /* clarity boost 🔥 */
+
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeUp 1.5s ease forwards;
+}
+
+/* animation */
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+</style>
+
 <section id="featured">
 <h2>Featured Dishes</h2>
 <div class="dish">
@@ -33,32 +208,59 @@
 <h3>Margherita Pizza</h3>
 <p>₹129.99</p>
 <button onclick="addToCart('Margherita Pizza', 129.99)">Add to Cart</button>
-</div>
+<a href=""tel:6281913543">
+    <button>Call Now</button>
+    </a>
+    </div> 
 <div class="dish">
 <img src="images/classic-burger.jpg" alt="Classic Burger">
 <h3>Classic Burger</h3>
 <p>₹99.99</p>
 <button onclick="addToCart('Classic Burger', 99.99)">Add to Cart</button>
+<a href=""tel:6281913543">
+    <button>Call Now</button>
+    </a> 
 </div>
 <div class="dish">
 <img src="images/Pasta Carbonara.jpg">
 <h3>Pasta Carbonara</h3>
 <p>₹149.99</p>
 <button onclick="addToCart('Pasta Carbonara', 149.99)">Add to Cart</button>
+<a href=""tel:6281913543">
+    <button>Call Now</button>
+    </a> 
 </div>
 <div class="dish">
     <img src="images/Grilled Chicken.jpg" alt="Grilled Chicken">
     <h4>Grilled Chicken</h4>
     <p>₹299.99</p>
     <button onclick="addToCart('Grilled Chicken', 299.99)">Add to Cart</button>
+    <a href=""tel:6281913543">
+    <button>Call Now</button>
+    </a> 
 </div>
-</section>
-
+<div class="dish">
+    <img src ="images/Biryani.jpg" alt="Biryani">
+    <h4>hyderabad Biryani</h4>
+    <p>₹199.99</p>
+    <button onclick="addToCart('hyderabad Biryani', 199.99)">Add to Cart</button>
+    <a href=""tel:6281913543">
+    <button>Call Now</button>
+    </a> 
+</div>
 <section id="about">
 <h2>About Us</h2>
 <p>We serve the best quality food with fresh ingredients. Order now!</p>
 </section>
 
+<div id="image-modal" class="image-modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <button class="modal-close" aria-label="Close image">×</button>
+    <img id="modal-img" src="" alt="Opened image">
+    <div class="modal-copy">
+        <h3 id="modal-title"></h3>
+        <a href="menu.html" class="btn">Order Now</a>
+    </div>
+</div>
 <footer id="contact">
 <p>© 2026 Delicious Bites</p>
 <p>Contact: info@deliciousbites.com | Phone: (6281913543) 456-7890</p>

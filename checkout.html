@@ -49,14 +49,56 @@
 <label for="cvv">CVV:</label>
 <input type="text" id="cvv" required><br>
 </div>
+<style>
+#testimonials {
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    padding: 60px 20px;
+    background: #111;
+    color: #476749;
+}
+
+/* animated light */
+#testimonials::before {
+    content: "";
+    position: absolute;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(120deg, transparent, rgba(255,255,255,0.2), transparent);
+    animation: lightMove 5s linear infinite;
+}
+
+@keyframes lightMove {
+    0% { transform: translateX(-100%) translateY(-100%); }
+    100% { transform: translateX(100%) translateY(100%); }
+}
+
+#testimonials h2,
+.testimonial {
+    position: relative;
+    z-index: 1;
+}
+</style>
 
 <div id="upi-fields" style="display:none;">
 <label for="mobile">Mobile Number (linked to UPI):</label>
 <input type="tel" id="mobile" placeholder="Enter your mobile number" required><br>
 <p>Pay to UPI ID: <strong>9704278736@fam</strong></p>
 <p>Mobile: 6281913543</p>
-<p>Scan QR Code or use UPI app to pay ₹<span id="upi-amount">0.00</span></p>
+<p>Scan the QR code or use a UPI app button to pay ₹<span id="upi-amount">0.00</span></p>
 <img id="upi-qr" src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=upi://pay?pa=9704278736@fam&pn=Delicious%20Bites&cu=INR" alt="UPI QR Code" style="border: 1px solid #ccc; padding: 10px;">
+<p class="small-note">Enter delivery details and UPI mobile number to reveal the PhonePe, GPay, and Paytm buttons.</p>
+<div class="upi-app-links" style="display:none;">
+    <a id="gpay-link" href="#" class="btn upi-btn">Pay with Google Pay</a>
+    <a id="phonepe-link" href="#" class="btn upi-btn">Pay with PhonePe</a>
+    <a id="paytm-link" href="#" class="btn upi-btn">Pay with Paytm</a>
+</div>
+<button type="button" id="confirm-payment" class="btn" style="margin-top:15px; display:none;">I have paid</button>
+<div id="payment-notice" class="payment-notice info" style="display:none;">
+</div>
+    
+
 </div>
 <button type="submit" class="btn">Place Order</button>
 </form>
